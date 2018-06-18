@@ -4,9 +4,10 @@ TODO: Add gifs demonstrating the different behaviors
 TODO: Add a map of the data repository
 
 [![Situated Weazelball HD Video](https://img.youtube.com/vi/TO_SG7kNU5Q/0.jpg)](https://www.youtube.com/watch?v=TO_SG7kNU5Q)
-<i>Figure 1</i> - Weazelball behavior in situ
 
-Click on the above image to view the behavior of the Weazelball in situ on YouTube.  Gifs of the simulated Weazelball for each simulator are embedded below to give an idea of the behavior exhibited by a simulated Weazelball.  Unfortunately, the gifs may not fully reflect the behavior due to the compression applied.  For each gif, a link to a HD video on YouTube is provided which will give a more accurate idea of how the simulated Weazelball performed for each simulator.
+<i>Figure 1</i> - Weazelball behavior in situ ([Situated Weazelball HD Video on YouTube](https://www.youtube.com/watch?v=TO_SG7kNU5Q))
+
+Click on the link to view the behavior of the Weazelball in situ on YouTube.  Gifs of the simulated Weazelball for each simulator are embedded below to give an idea of the behavior exhibited by a simulated Weazelball.  Unfortunately, the gifs may not fully reflect the behavior due to the compression applied.  For each gif, a link to a HD video on YouTube is provided which will give a more accurate idea of how the simulated Weazelball performed for each simulator.
 
 ![](https://github.com/PositronicsLab/wild-robot/wiki/images/ode.gif)
 

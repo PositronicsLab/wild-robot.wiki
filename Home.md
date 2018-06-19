@@ -17,7 +17,7 @@ Click on the link to view the behavior of the Weazelball in situ on YouTube.  Gi
 
 ![](https://github.com/PositronicsLab/wild-robot/wiki/images/bullet.gif)
 
-<i>Figure 4</i> - The Weazelball simulated in Bullet ([Bullet Video on YouTube](https://www.youtube.com/watch?v=bcKIRt25t1s)).  The performance of Gazebo 4.0 with Bullet demonstrates how a simulation can fail dramatically.  We talked with Erwin Coumins and he explained that Bullet had not been well integrated into Gazebo in this particular version of Gazebo.  Our examination of the DART integration supports his claim, so we would like to make clear that this behavior is not representative of Bullet itself.  This issue highlights a significant problem in selecting a simulator.  Users may not be fully aware of how well supported a simulator actually is in a preferred environment.
+<i>Figure 4</i> - The Weazelball simulated in Bullet ([Bullet Video on YouTube](https://www.youtube.com/watch?v=bcKIRt25t1s)).  The performance of Gazebo 4.0 with Bullet demonstrates how a simulation can fail dramatically.  We talked with Erwin Coumins and he explained that Bullet had not been well integrated into Gazebo in this particular version of Gazebo.  Our examination of the DART integration supports his claim, so we would like to make clear that **this behavior is not representative of Bullet itself**.  This issue highlights a significant problem in selecting a simulator.  Users may not be fully aware of how well supported a simulator actually is in a preferred environment.
 
 
 ![](https://github.com/PositronicsLab/wild-robot/wiki/images/simwise.gif)
